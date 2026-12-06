@@ -19,7 +19,7 @@ import Day21
 import Day22
 import Day23
 import Day24
-import Day25
+import Day25 hiding (main)
 import Day3
 import Day4
 import Day5
